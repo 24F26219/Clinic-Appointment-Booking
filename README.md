@@ -11,3 +11,4 @@ A Clinic Appointment Booking System developed for Software Quality Assurance cou
 - Improved appointment booking validation.
 - Added validation for patients who already have an appointment.
 - All six automated tests passed successfully.
+Repository collaboration verified
