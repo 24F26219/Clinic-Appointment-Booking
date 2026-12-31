@@ -12,3 +12,8 @@ A Clinic Appointment Booking System developed for Software Quality Assurance cou
 - Added validation for patients who already have an appointment.
 - All six automated tests passed successfully.
 Repository collaboration verified
+## Code Review – Version 2.1
+
+- Reviewed appointment reminder preparation functionality.
+- Verified five automated reminder preparation tests.
+- Actual SMS and email delivery integration remains pending.
